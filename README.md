@@ -62,7 +62,7 @@ Principais etapas realizadas:
 
 ## ✍️ Autor
 
-Projeto desenvolvido por Mariana Fernandes como parte de um desafio de análise de dados no setor de telecomunicações.
+Projeto desenvolvido por João Victor Pereira como parte de um desafio de análise de dados no setor de telecomunicações.
 
 <br/>
 
